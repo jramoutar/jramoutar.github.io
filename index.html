@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JR RAMOUTAR — VISUAL ARTIST</title>
+<link rel="icon" type="image/png" href="favicon-32.png">
+<link rel="apple-touch-icon" href="favicon-192.png">
+<style>
+  :root{
+    --ink:#111111;
+    --paper:#ffffff;
+    --rust:#c0392b;
+    --line:#e5e5e5;
+    --muted:#888888;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  header{
+    max-width:900px;
+    margin:0 auto;
+    padding:64px 24px 0;
+  }
+  .kicker{
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:0.24em;
+    color:var(--rust);
+    margin:0 0 10px;
+    font-weight:700;
+  }
+  .kicker::before{
+    content:'"';
+  }
+  .kicker::after{
+    content:'"';
+  }
+  h1{
+    font-size:22px;
+    margin:0 0 40px;
+    font-weight:700;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+  }
+  .bio-block{
+    display:flex;
+    flex-direction:row;
+    align-items:flex-start;
+    gap:44px;
+    max-width:900px;
+    margin:0 auto;
+    padding:0 24px 60px;
+  }
+  @media (max-width: 700px){
+    .bio-block{flex-direction:column; align-items:center; text-align:center;}
+    header{padding-top:48px;}
+  }
+  .portrait{
+    width:280px;
+    flex-shrink:0;
+    background:var(--line);
+    overflow:hidden;
+    border:1px solid var(--line);
+  }
+  .portrait img{
+    width:100%;
+    height:auto;
+    display:block;
+  }
+  .bio-text{
+    padding-top:8px;
+  }
+  .bio-text p{
+    font-size:17px;
+    margin:0 auto;
+    max-width:52ch;
+  }
+  section{
+    max-width:920px;
+    margin:0 auto;
+    padding:40px 24px 80px;
+    border-top:1px solid var(--line);
+  }
+  h2{
+    text-transform:uppercase;
+    letter-spacing:0.18em;
+    font-size:12px;
+    font-weight:700;
+    color:var(--rust);
+    margin:0 0 30px;
+  }
+  h2::before{content:'"';}
+  h2::after{content:'"';}
+  .show-list{
+    list-style:none;
+    margin:0;
+    padding:0;
+  }
+  .show-list li{
+    display:grid;
+    grid-template-columns:70px 1fr;
+    gap:20px;
+    padding:14px 0;
+    border-bottom:1px solid var(--line);
+    font-size:15px;
+  }
+  .show-list li:last-child{border-bottom:none;}
+  .show-year{
+    color:var(--muted);
+    font-size:13px;
+    font-weight:700;
+  }
+  footer{
+    max-width:920px;
+    margin:0 auto;
+    padding:40px 24px 80px;
+    font-size:14px;
+    color:var(--muted);
+  }
+  footer a{color:var(--rust); text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+</style>
+</head>
+<body>
+
+<header>
+  <p class="kicker">Visual Artist — Orlando, FL</p>
+</header>
+
+<div class="bio-block">
+  <div class="portrait">
+    <img src="portrait.jpg" alt="JR Ramoutar">
+  </div>
+  <div class="bio-text">
+    <h1>JR Ramoutar</h1>
+    <p>
+      JR Ramoutar is a visual artist and musician residing in Orlando, Florida but born in
+      Scarborough, Canada. His works vary in media including but not limited to oil, acrylic,
+      watercolor and ink. He is currently represented by The Gallery 32789 in Winter Park, FL.
+    </p>
+  </div>
+</div>
+
+<section>
+  <h2>Solo Exhibitions</h2>
+  <ul class="show-list">
+    <li>
+      <span class="show-year">2024</span>
+      <span><em>From the Bottom of My Art</em> — Healthy West Orange Arts &amp; Heritage Center, Oakland, FL<br>May 4 – Aug 3, 2024</span>
+    </li>
+    <li>
+      <span class="show-year">2023</span>
+      <span><em>APOLOGIES</em> — 311 Gallery, Raleigh, NC<br>Sep 1 – Sep 29, 2023</span>
+    </li>
+    <li>
+      <span class="show-year">2023</span>
+      <span><em>Every Brilliant Thing</em> — Garden Theatre, Winter Garden, FL<br>Sep 6 – 24, 2023</span>
+    </li>
+    <li>
+      <span class="show-year">2023</span>
+      <span><em>Good Fortune</em> — Bang &amp; Olufsen, Orlando, FL<br>Aug 26 – Dec 2023</span>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Group Exhibitions</h2>
+  <ul class="show-list">
+    <li>
+      <span class="show-year">2026</span>
+      <span><em>Illuminations &amp; Shadow</em> — SOBO Gallery, Winter Garden, FL<br>Aug 1 – Aug 31, 2026</span>
+    </li>
+    <li>
+      <span class="show-year">2026</span>
+      <span><em>Top Choice Awards</em> — SOBO Gallery, Winter Garden, FL<br>April – May, 2026</span>
+    </li>
+    <li>
+      <span class="show-year">2026</span>
+      <span><em>Art in Bloom</em> — Orlando Museum of Art, Orlando, FL<br>April 9 – April 12, 2026</span>
+    </li>
+    <li>
+      <span class="show-year">2024</span>
+      <span><em>Festival of Trees</em> — Orlando Museum of Art, Orlando, FL<br>Nov 16 – Nov 24</span>
+    </li>
+    <li>
+      <span class="show-year">2024</span>
+      <span><em>Recycled Art Exhibition</em> — Casselberry Art House, Casselberry, FL<br>April 5 – 30</span>
+    </li>
+    <li>
+      <span class="show-year">2024</span>
+      <span><em>Art in Bloom 2024</em> — Orlando Museum of Art, Orlando, FL<br>April 5 – 7</span>
+    </li>
+    <li>
+      <span class="show-year">2024</span>
+      <span><em>Top Choice Awards</em> — SOBO Gallery, Winter Garden, FL<br>April 2 – May 25</span>
+    </li>
+    <li>
+      <span class="show-year">2024</span>
+      <span><em>6th Annual Florida Showcase</em> — Snap!, Orlando, FL<br>December 2024</span>
+    </li>
+    <li>
+      <span class="show-year">2023</span>
+      <span><em>Florida Winter</em> — Healthy West Orange Arts &amp; Heritage Center, Oakland, FL<br>December 2023</span>
+    </li>
+    <li>
+      <span class="show-year">2023</span>
+      <span><em>Art in Bloom</em> — Orlando Museum of Art, Orlando, FL<br>March 2023</span>
+    </li>
+    <li>
+      <span class="show-year">2023</span>
+      <span><em>Unusual Frida</em> — Harry P. Leu Gardens, Orlando, FL<br>January 2023</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>Trees</em> — Healthy West Orange Arts &amp; Heritage Center, Oakland, FL<br>December 2022</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>Dia De Los Muertos</em> — CityArts, Orlando, FL<br>October 2022</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>Hispanic Heritage Month</em> — Healthy West Orange Arts &amp; Heritage Center, Oakland, FL<br>September 2022</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>Taboo</em> — College Park Art Gallery, Orlando, FL<br>September 2022</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>Objects of Affection</em> — SOBO Art Gallery, Winter Garden, FL<br>August 2022</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>This &amp; That Mixed Media</em> — College Park Art Gallery, Orlando, FL<br>July 2022</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>Land, Water, Air</em> — Healthy West Orange Arts &amp; Heritage Center, Oakland, FL<br>July 2022</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>Celebration of Flowers</em> — CityArts, Orlando, FL<br>June 2022</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>Pop/Graffiti</em> — College Park Art Gallery, Orlando, FL<br>May 2022</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>Artivism</em> — CityArts, Orlando, FL<br>April 2022</span>
+    </li>
+    <li>
+      <span class="show-year">2022</span>
+      <span><em>Top Choice Awards</em> — SOBO Art Gallery, Winter Garden, FL<br>April 2022</span>
+    </li>
+  </ul>
+</section>
+
+<footer>
+  Contact: <a href="mailto:jambvantramoutar@gmail.com">jambvantramoutar@gmail.com</a>
+</footer>
+
+</body>
+</html>
